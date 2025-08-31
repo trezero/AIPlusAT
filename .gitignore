@@ -8,6 +8,9 @@
 /logs
 /profiles
 
+# AI Profiles
+CLAUDE.md
+
 # Ignore temporary files
 docker-compose.override.yml
 __pycache__
